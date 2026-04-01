@@ -1,0 +1,20 @@
+2026-03-10 17:08:08,537 - INFO - Retrying request to /chat/completions in 0.461587 seconds
+2026-03-10 17:08:08,537 - INFO - Retrying request to /chat/completions in 0.398622 seconds
+2026-03-10 17:08:55,981 - INFO - Retrying request to /chat/completions in 0.951665 seconds
+2026-03-10 17:08:56,074 - INFO - Retrying request to /chat/completions in 0.758837 seconds
+2026-03-10 17:09:43,870 - ERROR - LLM error: Request timed out.
+2026-03-10 17:09:43,995 - ERROR - LLM error: Request timed out.
+2026-03-10 17:10:30,929 - INFO - Retrying request to /chat/completions in 0.494269 seconds
+2026-03-10 17:11:18,481 - INFO - Retrying request to /chat/completions in 0.846099 seconds
+2026-03-10 17:12:06,380 - ERROR - LLM error: Request timed out.
+2026-03-10 17:12:53,946 - INFO - Retrying request to /chat/completions in 0.409850 seconds
+2026-03-10 17:12:53,962 - INFO - Retrying request to /chat/completions in 0.447037 seconds
+2026-03-10 17:13:41,384 - INFO - Retrying request to /chat/completions in 0.846278 seconds
+2026-03-10 17:13:41,447 - INFO - Retrying request to /chat/completions in 0.869904 seconds
+2026-03-10 17:14:29,282 - ERROR - LLM error: Request timed out.
+2026-03-10 17:14:29,360 - ERROR - LLM error: Request timed out.
+2026-03-10 17:15:16,485 - INFO - Retrying request to /chat/completions in 0.405764 seconds
+2026-03-10 17:16:03,943 - INFO - Retrying request to /chat/completions in 0.788856 seconds
+2026-03-10 17:16:51,807 - ERROR - LLM error: Request timed out.
+2026-03-10 17:17:39,275 - INFO - Retrying request to /chat/completions in 0.375177 seconds
+2026-03-10 17:17:39,275 - INFO - Retrying request to /chat/completions in 0.422352 seconds

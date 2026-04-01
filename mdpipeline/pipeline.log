@@ -1,0 +1,10 @@
+2026-03-06 14:24:27,339 - INFO - Processing file: raw_files\077277a1-1f9d-4d71-900a-a9454f21cef9.md
+2026-03-06 14:24:27,498 - INFO - Stage 1 OCR cleaning complete
+2026-03-06 14:24:27,512 - INFO - Stage 2 script repair complete
+2026-03-06 14:35:24,140 - INFO - Processing file: raw_files\0faa5247-85a6-4193-92fb-e5ddabd1f460.md
+2026-03-06 14:35:24,157 - INFO - Stage 1 OCR cleaning complete
+2026-03-06 14:35:24,159 - INFO - Stage 2 script repair complete
+2026-03-06 14:40:40,666 - INFO - Local LLM processed chunk
+2026-03-06 14:47:30,088 - INFO - Local LLM processed chunk
+2026-03-06 14:53:32,843 - INFO - Local LLM processed chunk
+2026-03-06 15:03:10,958 - INFO - Local LLM processed chunk

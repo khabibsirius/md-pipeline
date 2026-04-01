@@ -1,0 +1,60 @@
+2026-03-11 10:22:23,400 - ERROR - Fatal error in 0f20f94b-72a1-466f-b155-b7d782975951.md
+Traceback (most recent call last):
+  File "C:\Users\trash\PycharmProjects\mdpipeline\pipeline.py", line 114, in main
+    result = process_file(input_path)
+  File "C:\Users\trash\PycharmProjects\mdpipeline\pipeline.py", line 47, in process_file
+    text = clean_uzbek_ocr(text)
+  File "C:\Users\trash\PycharmProjects\mdpipeline\ocr_cleaner.py", line 169, in clean_uzbek_ocr
+    text = re.sub(r'<span\s+id="page-\d+-\d+">\s*</span>', '', text)
+  File "C:\Users\trash\AppData\Local\Programs\Python\Python314\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'NoneType'
+2026-03-11 10:22:23,435 - ERROR - Fatal error in 0f7e84a5-c883-4daf-9c32-d2e657188cec.md
+Traceback (most recent call last):
+  File "C:\Users\trash\PycharmProjects\mdpipeline\pipeline.py", line 114, in main
+    result = process_file(input_path)
+  File "C:\Users\trash\PycharmProjects\mdpipeline\pipeline.py", line 47, in process_file
+    text = clean_uzbek_ocr(text)
+  File "C:\Users\trash\PycharmProjects\mdpipeline\ocr_cleaner.py", line 169, in clean_uzbek_ocr
+    text = re.sub(r'<span\s+id="page-\d+-\d+">\s*</span>', '', text)
+  File "C:\Users\trash\AppData\Local\Programs\Python\Python314\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'NoneType'
+2026-03-11 10:22:23,436 - ERROR - Fatal error in 0f8ad26f-5ecf-4fb8-822a-cd5815f4c0a2.md
+Traceback (most recent call last):
+  File "C:\Users\trash\PycharmProjects\mdpipeline\pipeline.py", line 114, in main
+    result = process_file(input_path)
+  File "C:\Users\trash\PycharmProjects\mdpipeline\pipeline.py", line 47, in process_file
+    text = clean_uzbek_ocr(text)
+  File "C:\Users\trash\PycharmProjects\mdpipeline\ocr_cleaner.py", line 169, in clean_uzbek_ocr
+    text = re.sub(r'<span\s+id="page-\d+-\d+">\s*</span>', '', text)
+  File "C:\Users\trash\AppData\Local\Programs\Python\Python314\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'NoneType'
+2026-03-11 10:22:23,439 - ERROR - Fatal error in 0fa02ef4-db4d-40c8-b925-8be0c5610b5b.md
+Traceback (most recent call last):
+  File "C:\Users\trash\PycharmProjects\mdpipeline\pipeline.py", line 114, in main
+    result = process_file(input_path)
+  File "C:\Users\trash\PycharmProjects\mdpipeline\pipeline.py", line 47, in process_file
+    text = clean_uzbek_ocr(text)
+  File "C:\Users\trash\PycharmProjects\mdpipeline\ocr_cleaner.py", line 169, in clean_uzbek_ocr
+    text = re.sub(r'<span\s+id="page-\d+-\d+">\s*</span>', '', text)
+  File "C:\Users\trash\AppData\Local\Programs\Python\Python314\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'NoneType'
+2026-03-11 10:22:23,440 - ERROR - Fatal error in 0faa5247-85a6-4193-92fb-e5ddabd1f460.md
+Traceback (most recent call last):
+  File "C:\Users\trash\PycharmProjects\mdpipeline\pipeline.py", line 114, in main
+    result = process_file(input_path)
+  File "C:\Users\trash\PycharmProjects\mdpipeline\pipeline.py", line 47, in process_file
+    text = clean_uzbek_ocr(text)
+  File "C:\Users\trash\PycharmProjects\mdpipeline\ocr_cleaner.py", line 169, in clean_uzbek_ocr
+    text = re.sub(r'<span\s+id="page-\d+-\d+">\s*</span>', '', text)
+  File "C:\Users\trash\AppData\Local\Programs\Python\Python314\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'NoneType'

@@ -1,0 +1,135 @@
+INFO:root:Cleaning OCR...
+INFO:root:Chunking document...
+INFO:root:138 chunks created
+INFO:root:Algorithm processed chunk 0
+INFO:root:Algorithm processed chunk 1
+INFO:root:Algorithm processed chunk 2
+INFO:root:Algorithm processed chunk 3
+INFO:root:Algorithm processed chunk 6
+INFO:root:Algorithm processed chunk 5
+INFO:root:Algorithm processed chunk 9
+INFO:root:Algorithm processed chunk 10
+INFO:root:Algorithm processed chunk 11
+INFO:root:Algorithm processed chunk 4
+INFO:root:Algorithm processed chunk 13
+INFO:root:Algorithm processed chunk 14
+INFO:root:Algorithm processed chunk 15
+INFO:root:Algorithm processed chunk 16
+INFO:root:Algorithm processed chunk 17
+INFO:root:Algorithm processed chunk 18
+INFO:root:Algorithm processed chunk 12
+INFO:root:Algorithm processed chunk 8
+INFO:root:Algorithm processed chunk 7
+INFO:root:Algorithm processed chunk 22
+INFO:root:Algorithm processed chunk 23
+INFO:root:LLM repairing chunk 24
+INFO:root:Algorithm processed chunk 20
+INFO:root:LLM repairing chunk 25
+INFO:root:Algorithm processed chunk 19
+INFO:root:Algorithm processed chunk 26
+INFO:root:LLM repairing chunk 27
+INFO:root:Algorithm processed chunk 21
+INFO:root:Algorithm processed chunk 28
+INFO:root:LLM repairing chunk 29
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:LLM repairing chunk 30
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:LLM repairing chunk 31
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Algorithm processed chunk 32
+INFO:root:Algorithm processed chunk 33
+INFO:root:Algorithm processed chunk 34
+INFO:root:Algorithm processed chunk 35
+INFO:root:Algorithm processed chunk 36
+INFO:root:Algorithm processed chunk 37
+INFO:root:Algorithm processed chunk 38
+INFO:root:Algorithm processed chunk 39
+INFO:root:Algorithm processed chunk 40
+INFO:root:Algorithm processed chunk 41
+INFO:root:Algorithm processed chunk 42
+INFO:root:Algorithm processed chunk 43
+INFO:root:Algorithm processed chunk 44
+INFO:root:Algorithm processed chunk 45
+INFO:root:LLM repairing chunk 46
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Algorithm processed chunk 47
+INFO:root:LLM repairing chunk 48
+INFO:openai._base_client:Retrying request to /chat/completions in 0.490411 seconds
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:LLM repairing chunk 49
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Algorithm processed chunk 50
+INFO:root:Algorithm processed chunk 51
+INFO:root:Algorithm processed chunk 52
+INFO:root:Algorithm processed chunk 53
+INFO:root:Algorithm processed chunk 54
+INFO:root:Algorithm processed chunk 55
+INFO:root:Algorithm processed chunk 56
+INFO:root:LLM repairing chunk 57
+INFO:openai._base_client:Retrying request to /chat/completions in 0.450166 seconds
+INFO:openai._base_client:Retrying request to /chat/completions in 0.765042 seconds
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:LLM repairing chunk 58
+INFO:openai._base_client:Retrying request to /chat/completions in 0.388227 seconds
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Algorithm processed chunk 59
+INFO:root:Algorithm processed chunk 60
+INFO:root:Algorithm processed chunk 61
+INFO:root:Algorithm processed chunk 62
+INFO:root:Algorithm processed chunk 63
+INFO:root:Algorithm processed chunk 64
+INFO:root:LLM repairing chunk 65
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Algorithm processed chunk 66
+INFO:root:Algorithm processed chunk 67
+INFO:root:Algorithm processed chunk 68
+INFO:root:Algorithm processed chunk 69
+INFO:root:Algorithm processed chunk 70
+INFO:root:Algorithm processed chunk 71
+INFO:root:Algorithm processed chunk 72
+INFO:root:Algorithm processed chunk 73
+INFO:root:Algorithm processed chunk 74
+INFO:root:LLM repairing chunk 75
+INFO:openai._base_client:Retrying request to /chat/completions in 0.496157 seconds
+INFO:openai._base_client:Retrying request to /chat/completions in 0.765347 seconds
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:LLM repairing chunk 76
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Algorithm processed chunk 77
+INFO:root:Algorithm processed chunk 78
+INFO:root:Algorithm processed chunk 79
+INFO:root:Algorithm processed chunk 80
+INFO:root:LLM repairing chunk 81
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Algorithm processed chunk 82
+INFO:root:Algorithm processed chunk 83
+INFO:root:Algorithm processed chunk 84
+INFO:root:Algorithm processed chunk 85
+INFO:root:Algorithm processed chunk 86
+INFO:root:Algorithm processed chunk 87
+INFO:root:Algorithm processed chunk 88
+INFO:root:LLM repairing chunk 89
+ERROR:root:LLM error: Request timed out.
+INFO:root:Algorithm processed chunk 90
+INFO:root:Algorithm processed chunk 91
+INFO:root:Algorithm processed chunk 92
+INFO:root:Algorithm processed chunk 93
+INFO:root:Algorithm processed chunk 94
+INFO:root:Algorithm processed chunk 95
+INFO:root:Algorithm processed chunk 96
+INFO:root:LLM repairing chunk 97
+INFO:openai._base_client:Retrying request to /chat/completions in 0.415692 seconds
+INFO:openai._base_client:Retrying request to /chat/completions in 0.381257 seconds
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Algorithm processed chunk 98
+INFO:root:Algorithm processed chunk 99
+INFO:root:Algorithm processed chunk 100
+INFO:root:Algorithm processed chunk 101
+INFO:root:Algorithm processed chunk 102
+INFO:root:Algorithm processed chunk 103
+INFO:root:Algorithm processed chunk 104
+INFO:root:LLM repairing chunk 105
+INFO:httpx:HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:LLM repairing chunk 106
+INFO:openai._base_client:Retrying request to /chat/completions in 0.818653 seconds
+INFO:openai._base_client:Retrying request to /chat/completions in 0.945798 seconds
